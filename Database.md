@@ -1,17 +1,23 @@
 # User
-Es un modelo que hereda de AbstractUser y agrega un campo last_login adicional para registrar la última vez que el usuario inició sesión en el sitio web. También tiene un método get_all_actions que recupera las últimas 10 acciones realizadas por cualquier personaje perteneciente al usuario.
+
+És un model que hereta d'AbstractUser i afegeix un camp last_login addicional per registrar l'última vegada que l'usuari va iniciar sessió al lloc web. També té un mètode get_all_actions que recupera les últimes 10 accions realitzades per qualsevol personatge pertanyent a l'usuari.
+Season
 
 # Season
-Es un modelo que registra la temporada del juego con detalles como el momento en que comienza y termina, el tiempo entre recargas, la última fecha y hora de recarga. También tiene un método time_until_next_recharge que calcula cuánto tiempo falta para la próxima recarga.
+És un model que registra la temporada del joc amb detalls com el moment en què comença i acaba, el temps entre recàrregues, l'última data i hora de recàrrega. També té un mètode time_until_next_recharge que calcula quant de temps falta per a la propera recàrrega.
+Character
 
-#Character
-Es un modelo que registra a cada personaje en el juego, incluyendo su dueño (el usuario que lo creó), la temporada en la que se encuentra, su apodo/nickname, los puntos de vida, mana, nivel y experiencia.
-   
-# Action
-Es un modelo que representa las acciones que pueden realizar los personajes en el juego. Tiene un nombre, una categoría (defensiva, ofensiva o pasiva), puntos de mana necesarios, tasa de éxito, experiencia ganada, daño infligido y salud restaurada.
-   
-# ActionLog 
-Es un modelo que registra cada acción realizada por un personaje en el juego, quién la realizó, a quién se dirigió, la acción específica, si tuvo éxito y el momento en que se llevó a cabo.
-   
+# Character
+És un model que registra a cada personatge en el joc, incloent el seu propietari (l'usuari que el va crear), la temporada en la qual es troba, el seu àlies/nickname, els punts de vida, mana, nivell i experiència.
+Action
+
+#Action
+És un model que representa les accions que poden realitzar els personatges en el joc. Té un nom, una categoria (defensiva, ofensiva o passiva), punts de mana necessaris, taxa d'èxit, experiència guanyada, dany infligit i salut restaurada.
+ActionLog
+
+# ActionLog
+És un model que registra cada acció realitzada per un personatge en el joc, qui la va realitzar, a qui es va dirigir, l'acció específica, si va tenir èxit i el moment en què es va dur a terme.
+Log
+
 # Log
-Es un modelo que registra los registros de diferentes tipos de mensajes (información, advertencia, error, fatal o SQL) junto con la fecha y hora actual, el usuario que los generó, un mensaje en sí mismo y, opcionalmente, un documento y un número de línea.
+És un model que registra els registres de diferents tipus de missatges (informació, advertiment, error, fatal o SQL) juntament amb la data i hora actual, l'usuari que els va generar, un missatge en si mateix i, opcionalment, un document i un número de línia.
