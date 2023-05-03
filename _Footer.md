@@ -1,10 +1,13 @@
-# Oeste
+# Look&Feel del Oeste
 
 ## Colores de texto y de fondo
 
-* Colores de texto:
-> Variaciones de marron para titulos y parrafos.
-* Colores de fondo:
+### Colores de texto:
+
+* Variaciones de marron para titulos y parrafos.
+
+###Colores de fondo:
+
 >#f2b880
 >#bfae8b
 >#6b4f39
