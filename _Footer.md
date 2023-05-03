@@ -12,8 +12,8 @@
 
 ## Fuentes de texto
 
-*Old Standard TT
-*Roboto Slab
-*serif
-*Open Sans
+* Old Standard TT
+* Roboto Slab
+* Serif
+* Open Sans
 
