@@ -1,16 +1,16 @@
-# Look&Feel del Oeste
+# Look&Feel del Oest
 
-## Colores de texto y de fondo
+## Colors de text i de fons
 
-### Colores de texto:
+### Colors de text:
 
-* Variaciones de marron oscuro para titulos y parrafos.
+* Variacions de marró fosc per a títols i paràgrafs.
 
-### Colores de fondo:
+### Colors de fons:
 
 ![image](https://user-images.githubusercontent.com/53744490/235982325-6717c153-ee33-4fc9-a52b-92f7c551f750.png)
 
-## Fuentes de texto
+## Tipus de lletra:
 
 * Old Standard TT
 * Roboto Slab
