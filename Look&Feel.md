@@ -4,7 +4,7 @@
 
 ### Colors de text:
 
-* Variacions de marró fosc per a títols i paràgrafs.
+* Diverses tonalitats de marró fosc per a títols i paràgrafs.
 
 ### Colors de fons:
 
