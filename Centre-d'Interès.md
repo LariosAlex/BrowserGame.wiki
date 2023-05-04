@@ -1,7 +1,3 @@
-# Centre d'interès del salvatge oest
+## El Salvatge Oest
 
-## Colors de text i de fons
-
-### Colors de text:
-
-* Diverses tonalitats de marró fosc per a títols i paràgrafs.
+El centre d'interès és el salvatge oest, amb ambients, accions i personatges basats en l'estil de vida d'aquells temps.
