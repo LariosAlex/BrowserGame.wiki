@@ -8,7 +8,7 @@
 # Character
 És un model que registra a cada personatge en el joc, incloent el seu propietari (l'usuari que el va crear), la temporada en la qual es troba, el seu àlies/nickname, els punts de vida, mana, nivell i experiència.
 
-#Action
+# Action
 És un model que representa les accions que poden realitzar els personatges en el joc. Té un nom, una categoria (defensiva, ofensiva o passiva), punts de mana necessaris, taxa d'èxit, experiència guanyada, dany infligit i salut restaurada.
 
 # ActionLog
