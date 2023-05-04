@@ -1,4 +1,4 @@
-# Look&Feel del salvatge Oest
+# Look&Feel del salvatge oest
 
 ## Colors de text i de fons
 
