@@ -1,1 +1,0 @@
-Here will be defined the center of interest.
