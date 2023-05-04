@@ -1,5 +1,3 @@
-# Look&Feel del salvatge oest
-
 ## Colors de text i de fons
 
 ### Colors de text:
